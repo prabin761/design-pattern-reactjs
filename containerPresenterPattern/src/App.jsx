@@ -1,6 +1,7 @@
 import AutoFocusInput from "./controled-uncontroled/AutoFocusInput"
 import Counter from "./controled-uncontroled/Counter"
 import CounterWithRef from "./controled-uncontroled/CounterWithRef"
+import FeedbackForm from "./controled-uncontroled/messy/FeedbackForm"
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <Counter/>
       <AutoFocusInput/>
       <CounterWithRef/>
+      <FeedbackForm/>
     </div>
   )
 }
